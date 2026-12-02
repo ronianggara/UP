@@ -1,0 +1,2 @@
+DOKUMEN CONTOH UNTUK DEMO
+File ini menggantikan hasil pindai dokumen pendaftar pada data contoh.
